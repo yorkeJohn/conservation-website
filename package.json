@@ -1,0 +1,42 @@
+{
+  "name": "conservation-website",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "payload": "payload",
+    "migrate": "payload migrate",
+    "generate": "payload generate:types && payload generate:importmap"
+  },
+  "engines": {
+    "node": "^24.22.3"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "3.97.0",
+    "@payloadcms/next": "3.97.0",
+    "@payloadcms/richtext-lexical": "3.97.0",
+    "@payloadcms/ui": "3.97.0",
+    "graphql": "16.15.0",
+    "next": "16.5.3",
+    "payload": "3.97.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@types/geojson": "7946.0.16",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}

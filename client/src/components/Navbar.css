@@ -1,9 +1,0 @@
-@reference 'tailwindcss';
-
-.nav-icon {
-  @apply flex items-center px-3 py-2 w-[40px] h-[24px] cursor-pointer text-white;
-}
-
-.nav-icon span {
-  @apply absolute bg-current transition-all duration-300 ease-in-out rounded-[1px] h-[2px] w-[16px];
-}

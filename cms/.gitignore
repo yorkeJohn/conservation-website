@@ -1,6 +1,0 @@
-node_modules
-.keystone
-generated/prisma
-*.db
-*.log
-storage

@@ -2,38 +2,12 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Run CMS",
-      "request": "launch",
-      "runtimeArgs": [
-        "run-script",
-        "dev"
-      ],
-      "runtimeExecutable": "npm",
-      "skipFiles": [
-        "<node_internals>/**"
-      ],
+      "name": "Run site",
       "type": "node",
-      "cwd": "${workspaceFolder}/cms"
-    },
-    {
-      "name": "Run Client",
       "request": "launch",
-      "runtimeArgs": [
-        "run-script",
-        "dev"
-      ],
       "runtimeExecutable": "npm",
-      "skipFiles": [
-        "<node_internals>/**"
-      ],
-      "type": "node",
-      "cwd": "${workspaceFolder}/client"
-    }
-  ],
-  "compounds": [
-    {
-      "name": "Run All",
-      "configurations": ["Run Client", "Run CMS"]
+      "runtimeArgs": ["run", "dev"],
+      "skipFiles": ["<node_internals>/**"]
     }
   ]
 }
