@@ -1,2 +1,14 @@
-*/.env
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+
+# local database and uploads
+/data
+
+.env
+.env.*
+!.env.example
+
+*.log
 .DS_Store

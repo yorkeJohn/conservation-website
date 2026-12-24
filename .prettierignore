@@ -1,0 +1,6 @@
+.next
+data
+package-lock.json
+src/payload-types.ts
+src/migrations
+src/app/(payload)
