@@ -11,10 +11,10 @@ import {GalleryImages, GalleryTags} from '@/collections/Gallery'
 import {Media} from '@/collections/Media'
 import {Organisms} from '@/collections/Organisms'
 import {Products} from '@/collections/Products'
-import {SubmissionPhotos, Submissions} from '@/collections/Submissions'
 import {Trails} from '@/collections/Trails'
 import {Users} from '@/collections/Users'
 import {globals} from '@/globals'
+import {createFirstAdmin} from '@/lib/admin'
 import {databaseUrl, dataDir} from '@/lib/paths'
 
 const src = path.resolve('src')
@@ -30,19 +30,9 @@ export default buildConfig({
     importMap: {baseDir: src},
     meta: {titleSuffix: ' | French Village Conservation'}
   },
-  collections: [
-    Announcements,
-    Trails,
-    Organisms,
-    Products,
-    GalleryImages,
-    GalleryTags,
-    Media,
-    Submissions,
-    SubmissionPhotos,
-    Users
-  ],
+  collections: [Announcements, Trails, Organisms, Products, GalleryImages, GalleryTags, Media, Users],
   globals,
+  onInit: createFirstAdmin,
   editor: lexicalEditor(),
   graphQL: {disable: true},
   /* the schema only ever changes through migrations, so every copy of the database is built the same way */
