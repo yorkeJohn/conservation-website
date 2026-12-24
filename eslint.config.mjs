@@ -7,8 +7,6 @@ export default defineConfig([
   ...nextTs,
   globalIgnores([
     '.next/**',
-    'client/**',
-    'cms/**',
     'next-env.d.ts',
     'src/payload-types.ts',
     'src/migrations/**',

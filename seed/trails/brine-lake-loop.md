@@ -1,0 +1,1 @@
+This moderate-difficulty trail winds along the beautiful Brine Lake. This scenic loop offers a perfect balance of challenging terrain and stunning views. This loop promises a fulfilling and picturesque hiking experience for visitors of many skill levels.

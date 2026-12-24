@@ -1,0 +1,114 @@
+[
+  {
+    "image": "chanterelle-gills.jpg",
+    "caption": "Chanterelles: delicious edible mushrooms",
+    "author": "John Yorke",
+    "dateTaken": "2023-08-30",
+    "tags": ["Mushrooms"]
+  },
+  {
+    "image": "lonely-trail.jpg",
+    "caption": "A lonely trail",
+    "author": "Justin Kaiser",
+    "dateTaken": "2023-09-19",
+    "tags": ["Trails", "Trees"]
+  },
+  {
+    "image": "chickadee.jpg",
+    "caption": "North American Black Capped Chickadees: the cutest birds in the forest",
+    "author": "Travis Burke",
+    "dateTaken": "2023-09-18",
+    "tags": ["Birds", "Wildlife"]
+  },
+  {
+    "image": "larch.jpg",
+    "caption": "The stunning american larch",
+    "author": "John Yorke",
+    "dateTaken": "2023-11-02",
+    "tags": ["Trees"]
+  },
+  {
+    "image": "red-maple.jpg",
+    "caption": "Red maples: a symbol of Canada",
+    "author": "Travis Burke",
+    "dateTaken": "2023-11-02",
+    "tags": ["Trees"]
+  },
+  {
+    "image": "white-pine-cone.jpg",
+    "caption": "Eastern white pines line our trails",
+    "author": "John Yorke",
+    "dateTaken": "2023-10-19",
+    "tags": ["Trails", "Trees"]
+  },
+  {
+    "image": "farmhouse-stones.jpg",
+    "caption": "Abandoned farmhouse just off of the trail",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails"]
+  },
+  {
+    "image": "farmhouse-ruins.jpg",
+    "caption": "Abandoned farmhouse just off of the trail",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails", "Trees"]
+  },
+  {
+    "image": "yellow-birch-fall.jpg",
+    "caption": "A beautiful yellow birch tree during the fall",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trees"]
+  },
+  {
+    "image": "forest-clearing.jpg",
+    "caption": "A nice seating area for a big groups of tired hikers",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails", "Trees"]
+  },
+  {
+    "image": "log-seating.jpg",
+    "caption": "A nice seating area for a big groups of tired hikers",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails", "Trees"]
+  },
+  {
+    "image": "abandoned-well.jpg",
+    "caption": "An old abandoned well just off the side of the trail",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails"]
+  },
+  {
+    "image": "trail-head-rocks.jpg",
+    "caption": "The head of the trail, stunning!",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails"]
+  },
+  {
+    "image": "trail-head-woods.jpg",
+    "caption": "The head of the trail, stunning!",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails"]
+  },
+  {
+    "image": "opening-in-the-trees.jpg",
+    "caption": "Remarkable opening in the trees",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trails", "Trees"]
+  },
+  {
+    "image": "outlook.jpg",
+    "caption": "Marvelous view from the outlook of the trailhead",
+    "author": "Terrence Goldsmith",
+    "dateTaken": "2023-11-23",
+    "tags": ["Trees"]
+  }
+]

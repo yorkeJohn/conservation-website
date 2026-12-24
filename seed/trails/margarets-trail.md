@@ -1,0 +1,1 @@
+This moderate difficulty trail promises an immersive experience, winding through picturesque landscapes dominated by the enchanting presence of yellow birches. Discover the perfect blend of tranquility and adventure as you embark on a journey surrounded by the vibrant hues of nature.

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "pauls-walk",
+    "name": "Paul's Walk",
+    "image": "boardwalk.jpg",
+    "difficulty": "easy",
+    "elevationGain": 25,
+    "color": "lake"
+  },
+  {
+    "slug": "brine-lake-loop",
+    "name": "Brine Lake Loop",
+    "image": "brine-lake.jpg",
+    "difficulty": "moderate",
+    "elevationGain": 10,
+    "color": "plum"
+  },
+  {
+    "slug": "margarets-trail",
+    "name": "Margaret's Trail",
+    "image": "rooted-trail.jpg",
+    "difficulty": "moderate",
+    "elevationGain": 30,
+    "color": "ochre"
+  },
+  {
+    "slug": "tamarack-trek",
+    "name": "Tamarack Trek",
+    "image": "tamarack-forest.jpg",
+    "difficulty": "difficult",
+    "elevationGain": 25,
+    "color": "pine"
+  }
+]

@@ -12,6 +12,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "payload": "payload",
     "migrate": "payload migrate",
+    "seed": "payload run src/seed.ts",
     "generate": "payload generate:types && payload generate:importmap"
   },
   "engines": {

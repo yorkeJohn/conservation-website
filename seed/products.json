@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "honeys",
+    "title": "Local Honeys",
+    "image": "honey.jpg",
+    "kind": "product",
+    "source": "Cosman & Whidden Honey",
+    "summary": "Indulge your taste buds in the sweet nectar of Nova Scotia with our Local Honey Collection! Sourced from the picturesque landscapes of our province, these honeys capture the essence of our vibrant flora."
+  },
+  {
+    "slug": "trail-tours",
+    "title": "Guided Trail Tours",
+    "image": "rooted-trail.jpg",
+    "kind": "service",
+    "summary": "Embark on an adventure through the heart of Nova Scotia with our Guided Trail Tours! Experience the beauty of our woodlands and coastal wonders as our knowledgeable guides lead you on a journey of discovery."
+  },
+  {
+    "slug": "pickles",
+    "title": "Pickles and Ferments",
+    "image": "pickles.jpg",
+    "kind": "product",
+    "source": "Third Generation Specialty Pickles & Preserves",
+    "summary": "Tantalize your taste buds with the zest of Nova Scotia's pickled delights! From the tangy crunch of sauerkraut to the effervescent kick of kombucha and the probiotic goodness of kefir, our collection is a celebration of local flavors and gut-friendly goodness."
+  },
+  {
+    "slug": "jams",
+    "title": "Local Jams and Jellies",
+    "image": "jams.jpg",
+    "kind": "product",
+    "source": "Thompson's Berries",
+    "summary": "Savour the sweetness of Nova Scotia with our Local Jam and Jelly Collection! Crafted from the luscious bounty of our province, these jars are a symphony of flavors that capture the essence of our unique terroir."
+  },
+  {
+    "slug": "blueberries",
+    "title": "Nova Scotia Blueberries",
+    "image": "blueberries.jpg",
+    "kind": "product",
+    "source": "Oxford",
+    "summary": "Introducing the exquisite Nova Scotia Blueberries - nature's little bursts of sweetness! Renowned for their exceptional flavor and deep, rich color, these succulent berries hail from the lush, pristine fields of Nova Scotia, where the perfect blend of climate and soil nurtures their unparalleled quality."
+  }
+]

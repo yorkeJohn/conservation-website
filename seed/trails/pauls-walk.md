@@ -1,0 +1,1 @@
+This easygoing senior-friendly path stands out as our most developed trail. With boardwalks and accessible features, it opens its arms to beginners and those with limited mobility. Take in the cliffside views of the birch forest below. Paul's Walk is not just a stroll; it's an inclusive experience, inviting everyone to experience Nova Scotia's natural beauty.
