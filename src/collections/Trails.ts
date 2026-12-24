@@ -3,10 +3,12 @@ import type {CollectionConfig} from 'payload'
 import {publicContent} from '@/lib/access'
 import {imageField, slugField} from '@/lib/fields'
 import {isLineString, lineStringSchema} from '@/lib/geo'
+import {refreshCollection} from '@/lib/revalidate'
 
 export const Trails: CollectionConfig = {
   slug: 'trails',
   access: publicContent,
+  hooks: refreshCollection,
   defaultSort: 'name',
   admin: {useAsTitle: 'name', defaultColumns: ['name', 'difficulty', 'color'], group: 'Content'},
   fields: [

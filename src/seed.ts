@@ -5,6 +5,7 @@ import {convertMarkdownToLexical, editorConfigFactory} from '@payloadcms/richtex
 import {getPayload} from 'payload'
 
 import {dataDir} from '@/lib/paths'
+import {revalidation} from '@/lib/revalidate'
 import type {Announcement, Config, GalleryImage, Organism, Product, Trail} from '@/payload-types'
 
 /*
@@ -23,6 +24,7 @@ for (const name of ['site.db', 'site.db-shm', 'site.db-wal', 'site.db-journal', 
   fs.rmSync(path.join(dataDir, name), {recursive: true, force: true})
 }
 
+revalidation.enabled = false
 const payload = await getPayload({config, disableOnInit: true})
 await payload.db.migrate()
 

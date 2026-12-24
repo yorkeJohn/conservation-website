@@ -2,10 +2,12 @@ import type {CollectionConfig} from 'payload'
 
 import {publicContent} from '@/lib/access'
 import {imageField, slugField} from '@/lib/fields'
+import {refreshCollection} from '@/lib/revalidate'
 
 export const Organisms: CollectionConfig = {
   slug: 'organisms',
   access: publicContent,
+  hooks: refreshCollection,
   defaultSort: 'name',
   admin: {useAsTitle: 'name', defaultColumns: ['name', 'type', 'conservationStatus'], group: 'Content'},
   fields: [

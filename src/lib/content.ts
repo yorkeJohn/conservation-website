@@ -25,6 +25,21 @@ export const getOrganisms = cache(async () => {
   return docs
 })
 
+export const getProducts = cache(async () => {
+  const {docs} = await (await payload()).find({collection: 'products', depth: 1, pagination: false})
+  return docs
+})
+
+export const getGallery = cache(async () => {
+  const {docs} = await (await payload()).find({collection: 'gallery-images', depth: 1, pagination: false})
+  return docs
+})
+
+export const getGalleryTags = cache(async () => {
+  const {docs} = await (await payload()).find({collection: 'gallery-tags', pagination: false})
+  return docs
+})
+
 /* relationships come back as ids unless they were populated, which every query above does */
 export const asMedia = (value: number | Media | null | undefined): Media => {
   if (!value || typeof value === 'number') {
