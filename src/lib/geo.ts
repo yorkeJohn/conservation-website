@@ -31,15 +31,34 @@ export const isLineString = (value: unknown): value is LineString => {
 const EARTH_RADIUS_KM = 6371
 const radians = (degrees: number) => (degrees * Math.PI) / 180
 
-/* straight-line distance along the path, so it reads slightly short on a winding trail */
+const distanceKm = ([lngA, latA]: number[], [lngB, latB]: number[]) => {
+  const a =
+    Math.sin(radians(latB - latA) / 2) ** 2 +
+    Math.cos(radians(latA)) * Math.cos(radians(latB)) * Math.sin(radians(lngB - lngA) / 2) ** 2
+  return 2 * EARTH_RADIUS_KM * Math.asin(Math.sqrt(a))
+}
+
+/* measured in straight lines between points, so it reads slightly short on a winding trail */
 export const lengthKm = (coordinates: number[][]) =>
-  coordinates.slice(1).reduce((total, [lng, lat], i) => {
-    const [prevLng, prevLat] = coordinates[i]
-    const a =
-      Math.sin(radians(lat - prevLat) / 2) ** 2 +
-      Math.cos(radians(prevLat)) * Math.cos(radians(lat)) * Math.sin(radians(lng - prevLng) / 2) ** 2
-    return total + 2 * EARTH_RADIUS_KM * Math.asin(Math.sqrt(a))
-  }, 0)
+  coordinates.slice(1).reduce((total, point, i) => total + distanceKm(coordinates[i], point), 0)
+
+/* where to put a path's name: halfway along it, or in the middle if it is a loop */
+export const labelPoint = (coordinates: number[][]) => {
+  const isLoop = distanceKm(coordinates[0], coordinates[coordinates.length - 1]) < 0.01
+  if (isLoop) {
+    return [0, 1].map(axis => coordinates.reduce((sum, point) => sum + point[axis], 0) / coordinates.length)
+  }
+  let remaining = lengthKm(coordinates) / 2
+  for (const [i, end] of coordinates.slice(1).entries()) {
+    const start = coordinates[i]
+    const step = distanceKm(start, end)
+    if (step >= remaining && step > 0) {
+      return start.map((value, axis) => value + (end[axis] - value) * (remaining / step))
+    }
+    remaining -= step
+  }
+  return coordinates[0]
+}
 
 /* draws several paths to one shared scale, as SVG path data inside a box of the given width */
 export const toSvgPaths = (lines: number[][][], width: number, padding: number) => {

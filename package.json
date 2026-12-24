@@ -26,6 +26,7 @@
     "@payloadcms/richtext-lexical": "3.97.0",
     "@payloadcms/ui": "3.97.0",
     "graphql": "16.15.0",
+    "maplibre-gl": "6.23.1",
     "next": "16.5.3",
     "payload": "3.97.0",
     "react": "19.3.1",
