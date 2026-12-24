@@ -19,11 +19,11 @@ const seedDir = path.resolve('seed')
 const read = (file: string) => fs.readFileSync(path.join(seedDir, file), 'utf8')
 const readJson = <T>(file: string): T => JSON.parse(read(file))
 
-for (const name of ['site.db', 'site.db-shm', 'site.db-wal', 'site.db-journal', 'media', 'submission-photos']) {
+for (const name of ['site.db', 'site.db-shm', 'site.db-wal', 'site.db-journal', 'media']) {
   fs.rmSync(path.join(dataDir, name), {recursive: true, force: true})
 }
 
-const payload = await getPayload({config})
+const payload = await getPayload({config, disableOnInit: true})
 await payload.db.migrate()
 
 const editorConfig = await editorConfigFactory.default({config: payload.config})
@@ -119,14 +119,6 @@ for (const [slug, page] of Object.entries(readJson<Record<string, PageSeed>>('pa
 const settings = readJson<Pick<Config['globals'], 'map' | 'footer'>>('settings.json')
 await payload.updateGlobal({slug: 'map', data: settings.map})
 await payload.updateGlobal({slug: 'footer', data: settings.footer})
-
-const {ADMIN_EMAIL: email, ADMIN_PASSWORD: password} = process.env
-if (email && password) {
-  await payload.create({collection: 'users', data: {email, password}})
-  payload.logger.info(`Created the admin user ${email}`)
-} else {
-  payload.logger.info('No ADMIN_EMAIL and ADMIN_PASSWORD set, so /admin will ask you to create the first user')
-}
 
 payload.logger.info('Seeded the site')
 process.exit(0)

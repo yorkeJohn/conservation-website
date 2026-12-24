@@ -1,1 +1,1 @@
-Did you take an interesting photo during your visit? [Send us some feedback](/feedback) with your image attached.
+Photos of the woods, the trails and the things that grow and live here, taken by our volunteers.

@@ -3,7 +3,6 @@ import Link from 'next/link'
 import {getGlobal} from '@/lib/content'
 
 const links = [
-  ['/feedback', 'Send feedback'],
   ['/disclaimer', 'Disclaimer'],
   ['/privacy', 'Privacy policy']
 ]

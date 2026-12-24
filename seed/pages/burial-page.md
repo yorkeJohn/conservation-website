@@ -8,4 +8,4 @@ Green burials typically occur in designated natural burial grounds, like this on
 
 These burial sites are great for promoting biodiversity and conservation efforts. Minimalistic grave markers, such as native plants or GPS coordinates, replace traditional headstones. Any and all funds generated from green burials at this site contribute to the preservation and restoration of the surrounding natural habitat. A green burial is a sustainable and harmonious approach to the final resting place that honours both the deceased and the environment.
 
-If you're looking for more information, or to inquire about our green burial service, please fill out the form below to be contacted by one of our volunteers. We look forward to speaking with you.
+If you're looking for more information, or to inquire about our green burial service, please call us to talk with one of our volunteers. We look forward to speaking with you.
