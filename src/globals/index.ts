@@ -2,11 +2,13 @@ import type {Field, GlobalConfig} from 'payload'
 
 import {publicGlobal} from '@/lib/access'
 import {imageField} from '@/lib/fields'
+import {refreshGlobal} from '@/lib/revalidate'
 
 const page = (slug: string, label: string, extra: Field[] = []): GlobalConfig => ({
   slug,
   label,
   access: publicGlobal,
+  hooks: refreshGlobal,
   admin: {group: 'Pages'},
   fields: [{name: 'title', type: 'text', required: true}, ...extra, {name: 'content', type: 'richText', required: true}]
 })
@@ -15,6 +17,7 @@ const MapView: GlobalConfig = {
   slug: 'map',
   label: 'Trail map',
   access: publicGlobal,
+  hooks: refreshGlobal,
   admin: {group: 'Settings'},
   fields: [
     {
@@ -38,6 +41,7 @@ const MapView: GlobalConfig = {
 const Footer: GlobalConfig = {
   slug: 'footer',
   access: publicGlobal,
+  hooks: refreshGlobal,
   admin: {group: 'Settings'},
   fields: [
     {name: 'address', type: 'textarea', required: true},

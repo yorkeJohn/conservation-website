@@ -2,10 +2,12 @@ import type {CollectionConfig} from 'payload'
 
 import {publicContent} from '@/lib/access'
 import {imageField} from '@/lib/fields'
+import {refreshCollection} from '@/lib/revalidate'
 
 export const GalleryTags: CollectionConfig = {
   slug: 'gallery-tags',
   access: publicContent,
+  hooks: refreshCollection,
   defaultSort: 'name',
   admin: {useAsTitle: 'name', group: 'Content'},
   fields: [{name: 'name', type: 'text', required: true, unique: true}]
@@ -14,6 +16,7 @@ export const GalleryTags: CollectionConfig = {
 export const GalleryImages: CollectionConfig = {
   slug: 'gallery-images',
   access: publicContent,
+  hooks: refreshCollection,
   defaultSort: '-dateTaken',
   admin: {useAsTitle: 'caption', defaultColumns: ['caption', 'author', 'dateTaken'], group: 'Content'},
   fields: [

@@ -116,6 +116,25 @@
   }
 }
 
+@layer components {
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.625rem 0.875rem;
+    border: 2px solid var(--color-bark);
+    background: var(--color-paper);
+    color: var(--color-ink);
+
+    &[aria-invalid='true'] {
+      border-color: var(--color-trail-rust);
+    }
+
+    &::placeholder {
+      color: color-mix(in srgb, var(--color-ink) 70%, var(--color-paper));
+    }
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   /* sections rise into place as they scroll in; browsers without scroll timelines just show them */
   @supports (animation-timeline: view()) {
