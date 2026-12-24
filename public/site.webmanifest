@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "short_name": "",
+  "name": "French Village Woodland Conservation",
+  "short_name": "French Village",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#134e4a",
-  "background_color": "#134e4a",
+  "theme_color": "#2c3b21",
+  "background_color": "#f6f1e6",
   "display": "standalone"
 }

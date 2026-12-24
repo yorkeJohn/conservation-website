@@ -103,7 +103,7 @@ for (const data of readJson<Pick<Announcement, 'text' | 'tone' | 'active'>[]>('a
   await payload.create({collection: 'announcements', data})
 }
 
-type PageSeed = {title: string; aboutTitle?: string; heroImage?: string; image?: string}
+type PageSeed = {title: string; intro?: string; aboutTitle?: string; heroImage?: string; image?: string}
 for (const [slug, page] of Object.entries(readJson<Record<string, PageSeed>>('pages.json'))) {
   await payload.updateGlobal({
     slug: slug as PageSlug,
