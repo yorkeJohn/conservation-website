@@ -74,8 +74,6 @@ export interface Config {
     'gallery-images': GalleryImage;
     'gallery-tags': GalleryTag;
     media: Media;
-    submissions: Submission;
-    'submission-photos': SubmissionPhoto;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -91,8 +89,6 @@ export interface Config {
     'gallery-images': GalleryImagesSelect<false> | GalleryImagesSelect<true>;
     'gallery-tags': GalleryTagsSelect<false> | GalleryTagsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
-    submissions: SubmissionsSelect<false> | SubmissionsSelect<true>;
-    'submission-photos': SubmissionPhotosSelect<false> | SubmissionPhotosSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -110,7 +106,6 @@ export interface Config {
     'products-page': ProductsPage;
     'burial-page': BurialPage;
     'gallery-page': GalleryPage;
-    'feedback-page': FeedbackPage;
     'privacy-page': PrivacyPage;
     'disclaimer-page': DisclaimerPage;
     map: Map;
@@ -123,7 +118,6 @@ export interface Config {
     'products-page': ProductsPageSelect<false> | ProductsPageSelect<true>;
     'burial-page': BurialPageSelect<false> | BurialPageSelect<true>;
     'gallery-page': GalleryPageSelect<false> | GalleryPageSelect<true>;
-    'feedback-page': FeedbackPageSelect<false> | FeedbackPageSelect<true>;
     'privacy-page': PrivacyPageSelect<false> | PrivacyPageSelect<true>;
     'disclaimer-page': DisclaimerPageSelect<false> | DisclaimerPageSelect<true>;
     map: MapSelect<false> | MapSelect<true>;
@@ -333,39 +327,6 @@ export interface GalleryTag {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "submissions".
- */
-export interface Submission {
-  id: number;
-  form: 'feedback' | 'burial';
-  name: string;
-  email: string;
-  phone?: string | null;
-  message: string;
-  photos?: (number | SubmissionPhoto)[] | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "submission-photos".
- */
-export interface SubmissionPhoto {
-  id: number;
-  updatedAt: string;
-  createdAt: string;
-  url?: string | null;
-  thumbnailURL?: string | null;
-  filename?: string | null;
-  mimeType?: string | null;
-  filesize?: number | null;
-  width?: number | null;
-  height?: number | null;
-  focalX?: number | null;
-  focalY?: number | null;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
 export interface User {
@@ -442,14 +403,6 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'media';
         value: number | Media;
-      } | null)
-    | ({
-        relationTo: 'submissions';
-        value: number | Submission;
-      } | null)
-    | ({
-        relationTo: 'submission-photos';
-        value: number | SubmissionPhoto;
       } | null)
     | ({
         relationTo: 'users';
@@ -582,37 +535,6 @@ export interface GalleryTagsSelect<T extends boolean = true> {
  */
 export interface MediaSelect<T extends boolean = true> {
   alt?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  url?: T;
-  thumbnailURL?: T;
-  filename?: T;
-  mimeType?: T;
-  filesize?: T;
-  width?: T;
-  height?: T;
-  focalX?: T;
-  focalY?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "submissions_select".
- */
-export interface SubmissionsSelect<T extends boolean = true> {
-  form?: T;
-  name?: T;
-  email?: T;
-  phone?: T;
-  message?: T;
-  photos?: T;
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "submission-photos_select".
- */
-export interface SubmissionPhotosSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
   url?: T;
@@ -849,32 +771,6 @@ export interface GalleryPage {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "feedback-page".
- */
-export interface FeedbackPage {
-  id: number;
-  title: string;
-  image: number | Media;
-  content: {
-    root: {
-      type: string;
-      children: {
-        type: any;
-        version: number;
-        [k: string]: unknown;
-      }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
-      indent: number;
-      version: number;
-    };
-    [k: string]: unknown;
-  };
-  updatedAt?: string | null;
-  createdAt?: string | null;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "privacy-page".
  */
 export interface PrivacyPage {
@@ -1023,18 +919,6 @@ export interface BurialPageSelect<T extends boolean = true> {
  */
 export interface GalleryPageSelect<T extends boolean = true> {
   title?: T;
-  content?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  globalType?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "feedback-page_select".
- */
-export interface FeedbackPageSelect<T extends boolean = true> {
-  title?: T;
-  image?: T;
   content?: T;
   updatedAt?: T;
   createdAt?: T;

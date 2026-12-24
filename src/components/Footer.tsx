@@ -1,9 +1,9 @@
 import Link from 'next/link'
 
 import {getGlobal} from '@/lib/content'
+import {phoneLink} from '@/lib/labels'
 
 const links = [
-  ['/feedback', 'Send feedback'],
   ['/disclaimer', 'Disclaimer'],
   ['/privacy', 'Privacy policy']
 ]
@@ -21,7 +21,7 @@ export async function Footer() {
           </div>
           <div>
             <h2 className="text-body">Call us</h2>
-            <a className="mt-2 block hover:underline" href={`tel:${phone.replace(/[^\d+]/g, '')}`}>
+            <a className="mt-2 block hover:underline" href={phoneLink(phone)}>
               {phone}
             </a>
           </div>

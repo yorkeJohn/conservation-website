@@ -63,7 +63,6 @@ export const globals: GlobalConfig[] = [
   page('products-page', 'Products and services'),
   page('burial-page', 'Green burial', [imageField()]),
   page('gallery-page', 'Gallery'),
-  page('feedback-page', 'Feedback', [imageField()]),
   page('privacy-page', 'Privacy policy'),
   page('disclaimer-page', 'Disclaimer'),
   MapView,

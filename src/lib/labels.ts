@@ -22,3 +22,5 @@ export const conservationStatuses: Record<Organism['conservationStatus'], {label
   EW: {label: 'Extinct in the wild', dot: 'bg-ink'},
   EX: {label: 'Extinct', dot: 'bg-ink'}
 }
+
+export const phoneLink = (phone: string) => `tel:${phone.replace(/[^\d+]/g, '')}`
