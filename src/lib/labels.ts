@@ -24,3 +24,11 @@ export const conservationStatuses: Record<Organism['conservationStatus'], {label
 }
 
 export const phoneLink = (phone: string) => `tel:${phone.replace(/[^\d+]/g, '')}`
+
+export const trailDots: Record<Trail['color'], string> = {
+  pine: 'bg-trail-pine',
+  rust: 'bg-trail-rust',
+  ochre: 'bg-trail-ochre',
+  lake: 'bg-trail-lake',
+  plum: 'bg-trail-plum'
+}

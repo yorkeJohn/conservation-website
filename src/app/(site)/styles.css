@@ -149,3 +149,19 @@
     transform: scale(1.06);
   }
 }
+
+/* MapLibre's controls, in the site's type and colours */
+.maplibregl-map {
+  font: 500 0.8125rem/1.4 var(--font-sign);
+  color: var(--color-ink);
+}
+
+.maplibregl-ctrl-group {
+  border-radius: 0;
+  background: var(--color-paper);
+
+  button {
+    width: 44px;
+    height: 44px;
+  }
+}
