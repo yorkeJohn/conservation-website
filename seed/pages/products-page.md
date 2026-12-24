@@ -1,0 +1,1 @@
+Explore the fruits of Nova Scotia's natural beauty with our curated selection of local products, and immerse yourself in our woodlands through educational guided tours. Support local conservation efforts by joining us on a journey that combines environmental stewardship with the charm of handpicked regional offerings.

@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "larch",
+    "name": "North American Larch",
+    "scientificName": "Larix laricina",
+    "image": "larch.jpg",
+    "type": "flora",
+    "conservationStatus": "LC"
+  },
+  {
+    "slug": "bobcat",
+    "name": "Bobcat",
+    "scientificName": "Lynx rufus",
+    "image": "bobcat.jpg",
+    "type": "fauna",
+    "conservationStatus": "VU"
+  },
+  {
+    "slug": "chanterelle",
+    "name": "Chanterelle",
+    "scientificName": "Cantharellus cibarius",
+    "image": "chanterelles-in-hand.jpg",
+    "type": "fungi",
+    "conservationStatus": "NT"
+  },
+  {
+    "slug": "white-pine",
+    "name": "Eastern White Pine",
+    "scientificName": "Pinus strobus",
+    "image": "white-pine.jpg",
+    "type": "flora",
+    "conservationStatus": "LC"
+  },
+  {
+    "slug": "yellow-birch",
+    "name": "Yellow Birch",
+    "scientificName": "Betula alleghaniensis",
+    "image": "yellow-birch-bark.jpg",
+    "type": "flora",
+    "conservationStatus": "VU"
+  },
+  {
+    "slug": "monarch",
+    "name": "Monarch",
+    "scientificName": "Danaus plexippus",
+    "image": "monarch.jpg",
+    "type": "fauna",
+    "conservationStatus": "EN"
+  },
+  {
+    "slug": "fern",
+    "name": "Rattlesnake Fern",
+    "scientificName": "Botrypus virginianus",
+    "image": "rattlesnake-fern.jpg",
+    "type": "flora",
+    "conservationStatus": "LC"
+  },
+  {
+    "slug": "fox",
+    "name": "North American Fox",
+    "scientificName": "Vulpes vulpes",
+    "image": "red-fox.jpg",
+    "type": "fauna",
+    "conservationStatus": "LC"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "text": "We are pleased to announce that our newest trail \"Tamarack Trek\" is finally open! Check it out during your next visit.",
+    "tone": "news",
+    "active": true
+  },
+  {
+    "text": "We are currently working on post-hurricane cleanup. Please note that some trails may remain hazardous until this cleanup is concluded.",
+    "tone": "caution",
+    "active": false
+  }
+]

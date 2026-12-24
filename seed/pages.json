@@ -1,0 +1,30 @@
+{
+  "home": {
+    "title": "Preserving Nova Scotia's nature and heritage",
+    "heroImage": "forest-floor.jpg",
+    "aboutTitle": "About us",
+    "image": "sunlit-trees.jpg"
+  },
+  "trails-page": {
+    "title": "Trails and map"
+  },
+  "ecosystem-page": {
+    "title": "Ecosystem"
+  },
+  "products-page": {
+    "title": "Products and services"
+  },
+  "burial-page": {
+    "title": "Green burial: resting in nature's embrace",
+    "image": "green-burial.jpg"
+  },
+  "gallery-page": {
+    "title": "Gallery"
+  },
+  "privacy-page": {
+    "title": "Privacy policy"
+  },
+  "disclaimer-page": {
+    "title": "Disclaimer"
+  }
+}
