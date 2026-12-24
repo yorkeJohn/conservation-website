@@ -1,0 +1,13 @@
+.git
+.github
+.next
+.vscode
+client
+cms
+data
+docs
+node_modules
+.env
+.env.*
+*.md
+!seed/**/*.md
