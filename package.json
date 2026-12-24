@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint src *.ts *.mjs",
+    "lint": "eslint --no-warn-ignored src *.ts *.mjs",
     "format": "prettier --write src seed *.ts *.mjs *.json .github",
     "typecheck": "next typegen && tsc --noEmit",
     "payload": "payload",
@@ -19,6 +19,8 @@
     "node": "^24.22.3"
   },
   "dependencies": {
+    "@fontsource-variable/national-park": "5.3.1",
+    "@fontsource-variable/source-serif-4": "5.3.2",
     "@payloadcms/db-sqlite": "3.97.0",
     "@payloadcms/next": "3.97.0",
     "@payloadcms/richtext-lexical": "3.97.0",
@@ -31,6 +33,7 @@
     "sharp": "0.35.6"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
     "@types/geojson": "7946.0.16",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
@@ -38,6 +41,7 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.3",
     "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
     "typescript": "5.9.3"
   }
 }

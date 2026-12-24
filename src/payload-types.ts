@@ -696,6 +696,10 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
 export interface Home {
   id: number;
   title: string;
+  /**
+   * One sentence under the title
+   */
+  intro: string;
   heroImage: number | Media;
   aboutTitle: string;
   image: number | Media;
@@ -959,6 +963,7 @@ export interface Footer {
  */
 export interface HomeSelect<T extends boolean = true> {
   title?: T;
+  intro?: T;
   heroImage?: T;
   aboutTitle?: T;
   image?: T;

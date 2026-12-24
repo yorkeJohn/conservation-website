@@ -1,0 +1,151 @@
+@import 'tailwindcss' source('../../');
+
+@theme {
+  --color-*: initial;
+  --color-black: #000;
+  --color-paper: #f6f1e6;
+  --color-paper-deep: #e8dfcb;
+  --color-moss: #4a6235;
+  --color-moss-deep: #2c3b21;
+  --color-bark: #7a5638;
+  --color-ink: #3b2a1e;
+  --color-ochre: #e3b457;
+  --color-transparent: transparent;
+
+  /* trail lines on the map */
+  --color-trail-pine: #2f5d3a;
+  --color-trail-rust: #b5472b;
+  --color-trail-ochre: #b87503;
+  --color-trail-lake: #2f6f8f;
+  --color-trail-plum: #7b3f61;
+
+  /* National Park is drawn from the routed lettering on wooden trail signs */
+  --font-sign: 'National Park Variable', system-ui, sans-serif;
+  --font-text: 'Source Serif 4 Variable', Georgia, serif;
+
+  --text-*: initial;
+  --text-small: 0.9375rem;
+  --text-small--line-height: 1.5;
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.6;
+  --text-lead: clamp(1.3rem, 1.15rem + 0.6vw, 1.625rem);
+  --text-lead--line-height: 1.45;
+  --text-head: clamp(2.125rem, 1.5rem + 2.6vw, 3.75rem);
+  --text-head--line-height: 1.05;
+  --text-display: clamp(2.375rem, 1.1rem + 5.4vw, 6.25rem);
+  --text-display--line-height: 0.98;
+
+  --spacing-gutter: clamp(1.25rem, 3.2vw, 3rem);
+  --spacing-section: clamp(5rem, 10vw, 9rem);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-text);
+    font-size: 100%;
+  }
+
+  body {
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-sign);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-moss);
+    color: var(--color-paper);
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 100rem;
+    margin-inline: auto;
+    padding-inline: var(--spacing-gutter);
+  }
+
+  .prose {
+    max-width: 65ch;
+
+    > * + * {
+      margin-top: 1.1em;
+    }
+
+    h2,
+    h3 {
+      margin-top: 2em;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+
+    ul {
+      list-style: disc;
+      padding-left: 1.25em;
+    }
+
+    ol {
+      list-style: decimal;
+      padding-left: 1.25em;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* sections rise into place as they scroll in; browsers without scroll timelines just show them */
+  @supports (animation-timeline: view()) {
+    .rise {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+
+  .settle {
+    animation: settle 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.06);
+  }
+}

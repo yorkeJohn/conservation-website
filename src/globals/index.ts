@@ -49,6 +49,7 @@ const Footer: GlobalConfig = {
 
 export const globals: GlobalConfig[] = [
   page('home', 'Home', [
+    {name: 'intro', type: 'text', required: true, admin: {description: 'One sentence under the title'}},
     {name: 'heroImage', type: 'upload', relationTo: 'media', required: true},
     {name: 'aboutTitle', type: 'text', required: true},
     imageField()

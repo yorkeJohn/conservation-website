@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" viewBox="0.00 0.00 512.00 512.00">
-<path fill="#FFFFFF" d="
+<path fill="#000" d="
   M 512.00 454.53
   L 512.00 455.83
   C 510.12 464.08 504.39 463.29 496.57 463.30
